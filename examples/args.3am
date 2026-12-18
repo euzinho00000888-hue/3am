@@ -1,0 +1,7 @@
+# Uso: 3am examples/args.3am banana maçã
+let a = os.args()
+say("Recebi", len(a), "argumento(s):", a)
+say("Sistema:", os.platform())
+
+let r = os.exec("echo olá do shell")
+say(trim(r.out))

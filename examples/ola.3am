@@ -1,0 +1,6 @@
+3am mode = interpretada
+
+say("Olá, mundo! São 3 da manhã e eu estou programando.")
+
+let nome = "madrugada"
+say("Bom dia, " + nome + "!")

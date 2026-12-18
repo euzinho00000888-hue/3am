@@ -1,0 +1,10 @@
+let pessoa = {nome: "Ana", idade: 30, hobbies: ["codar", "dormir"]}
+pessoa.idade += 1
+push(pessoa.hobbies, "café")
+
+say(pessoa)
+say(pessoa.nome, "tem", pessoa.idade, "anos")
+
+for chave in keys(pessoa) {
+    say("-", chave)
+}

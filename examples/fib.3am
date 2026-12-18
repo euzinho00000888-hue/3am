@@ -1,0 +1,10 @@
+3am mode = compilada
+
+fn fib(n) {
+    if n < 2 { return n }
+    return fib(n - 1) + fib(n - 2)
+}
+
+let inicio = time.ms()
+say("fib(27) =", fib(27))
+say("levou", time.ms() - inicio, "ms")

@@ -1,0 +1,15 @@
+3am mode = interpretada
+
+let r = http.get("https://api.github.com/zen")
+if r.ok {
+    say("Zen do GitHub:", r.body)
+} else {
+    say("Falhou:", r.status, r.error)
+}
+
+# JSON: manda um mapa e ele vira JSON sozinho
+let eco = http.post("https://httpbin.org/post", {mensagem: "oi das 3 da manhã"})
+if eco.ok {
+    let dados = json.parse(eco.body)
+    say("O servidor recebeu:", dados.json)
+}
